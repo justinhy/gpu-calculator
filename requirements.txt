@@ -1,0 +1,43 @@
+# GPU算力计算工具 - Phase 2 & Phase 3 依赖
+
+# Web框架
+streamlit==1.28.0
+pandas==2.0.3
+plotly==5.17.0
+
+# API框架
+fastapi==0.104.0
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# 数据库
+sqlalchemy==2.0.25
+alembic==1.13.0
+
+# CLI工具
+click==8.1.0
+typer==0.9.0
+rich==13.7.0
+
+# 数据处理
+numpy==1.24.3
+
+# HTTP客户端（Hugging Face集成）
+requests==2.31.0
+
+# 缓存（可选）
+redis==5.0.1
+
+# 生产服务器
+gunicorn==21.2.0
+
+# 开发工具
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.12.1
+isort==5.12.0
+mypy==1.8.0
+
+# Docker相关
+# （Docker和Docker Compose需要在系统级别安装）
